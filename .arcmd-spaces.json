@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "spaces": {
+    "spaces": {
+      "id": "8b58b47c861c",
+      "name": "日常",
+      "icon": "📚",
+      "color": "#F29BBB",
+      "theme": {
+        "colors": [
+          "#F29BBB"
+        ],
+        "intensity": 1,
+        "noise": 1,
+        "appearance": "auto",
+        "timeGradient": true
+      },
+      "pinsCollapsed": true
+    }
+  }
+}
